@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+requests
+pydantic
+docling
+torch
+torchvision
+pillow
+python-multipart
